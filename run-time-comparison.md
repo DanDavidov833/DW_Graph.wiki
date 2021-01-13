@@ -1,1 +1,1 @@
-![](https://ibb.co/6yy0txY)
+![Connected component](https://imgur.com/pN5YmJQ)
