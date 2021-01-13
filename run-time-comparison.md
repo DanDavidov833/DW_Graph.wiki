@@ -28,3 +28,14 @@ g_30000_240000 - which is 30,000 nodes and 24,0000 edges
 
 # Shortest path
 ![shortest path](https://user-images.githubusercontent.com/73952560/104445419-c352a100-55a1-11eb-9dbb-75a79e35941b.jpeg)
+
+
+
+
+* tested on pc with specs: 
+
+Processor: inter(R) core(TM) i7-7700HQ cpu @ 2.80 GHz 
+
+RAM: 8.00 GB 
+
+System type: 64 bit
