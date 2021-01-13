@@ -4,10 +4,15 @@
 
 the types of graphs we ran the test on is:
 g_10_80 - which is 10 nodes and 80 edges
+
 g_100_800 - which is 100 nodes and 800 edges
+
 g_1000_8000 - which is 1000 nodes and 8000 edges
+
 g_10000_80000 - which is 10,000 nodes and 80,000 edges
+
 g_20000_160000 - which is 20,000 nodes and 16,000 edges
+
 g_30000_240000 - which is 30,000 nodes and 24,0000 edges
 
 # Connected component
