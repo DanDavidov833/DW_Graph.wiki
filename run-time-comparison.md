@@ -1,1 +1,1 @@
-![P](https://ibb.co/6yy0txY)
+![Connected component](https://ibb.co/6yy0txY)
