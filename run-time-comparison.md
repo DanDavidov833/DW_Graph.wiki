@@ -16,6 +16,14 @@ g_20000_160000 - which is 20,000 nodes and 16,000 edges
 
 g_30000_240000 - which is 30,000 nodes and 24,0000 edges
 
+*tested on pc with specs:*
+
+**Processor: inter(R) core(TM) i7-7700HQ cpu @ 2.80 GHz**
+
+**RAM: 8.00 GB**
+
+**System type: 64 bit**
+
 # Connected component
 ![Connected component](https://user-images.githubusercontent.com/73952560/104444328-4ffc5f80-55a0-11eb-9088-31e7ce18f6eb.jpeg)
 
@@ -31,11 +39,3 @@ g_30000_240000 - which is 30,000 nodes and 24,0000 edges
 
 
 
-
-* tested on pc with specs: *
-
-**Processor: inter(R) core(TM) i7-7700HQ cpu @ 2.80 GHz **
-
-**RAM: 8.00 GB **
-
-**System type: 64 bit**
