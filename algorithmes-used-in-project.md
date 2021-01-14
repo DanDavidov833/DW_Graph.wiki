@@ -1,4 +1,5 @@
 ## bfs - breadth first search
+### mainly for strongly connected componet
 
 ![bfs](https://raw.githubusercontent.com/sivanyahav/OOP-Ex3/main/data/dfs.gif)
 
@@ -7,6 +8,7 @@ bfs algorithm is actually to go from one node to all other node to check if the 
 ******************************************
 
 ## dijkstra 
+### mainly to find shortest path from almony to plony
 
 ![dijk](https://www.geeksforgeeks.org/wp-content/uploads/Fig-11.jpg)
 
