@@ -3,8 +3,8 @@
 ### compare our graph in python vs. our graph in java vs. networkx graph
 
 the types of graphs we ran the test on is:
-
-|g_10_80 | which is 10 nodes and 80 edges|
+| ------------- | ------------- | --------|
+| g_10_80 | which is 10 nodes and 80 edges|
 
 |g_100_800| which is 100 nodes and 800 edges|
 
