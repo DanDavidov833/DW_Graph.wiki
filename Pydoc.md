@@ -1,8 +1,8 @@
-##DiGraph pydoc : 
+## DiGraph pydoc : 
 
 https://sylbris.github.io/DW_Graph/docs/DiGraph.html
 **************************************
 
-##GraphAlgo pydoc : 
+## GraphAlgo pydoc : 
 
 https://sylbris.github.io/DW_Graph/docs/GraphAlgo.html 
