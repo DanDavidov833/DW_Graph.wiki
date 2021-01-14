@@ -32,10 +32,10 @@ g_30000_240000 - which is 30,000 nodes and 24,0000 edges
 
 
 
-* tested on pc with specs: 
+* tested on pc with specs: *
 
-Processor: inter(R) core(TM) i7-7700HQ cpu @ 2.80 GHz 
+**Processor: inter(R) core(TM) i7-7700HQ cpu @ 2.80 GHz **
 
-RAM: 8.00 GB 
+**RAM: 8.00 GB **
 
-System type: 64 bit
+**System type: 64 bit**
