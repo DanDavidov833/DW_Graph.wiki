@@ -2,7 +2,7 @@
 
 ![bfs](https://raw.githubusercontent.com/sivanyahav/OOP-Ex3/main/data/dfs.gif)
 
-bfs algorithm is actually to go from one node to all other node to check if the graph is connected, This is done using the Hashmap we defined that initializes all nodes in false And then he goes over the nodes again and he starts at a certain node and goes over all his neighbors and every node he visited makes it true, and that way we know if there is a node that is not connected to the other nodes because it will remain marked in false. This algorithm is used in the Isconnected function to check whether the graph is linked - whether it is possible to reach any other vertex in the graph from any vertex
+bfs algorithm is actually to go from one node to all other node to check if the graph is connected,  that initializes all nodes in false And then he goes over the nodes again and he starts at a certain node and goes over all his neighbors and every node he visited makes it true, and that way we know if there is a node that is not connected to the other nodes because it will remain marked in false. This algorithm is used in the Isconnected function to check whether the graph is linked - whether it is possible to reach any other vertex in the graph from any vertex
 
 ******************************************
 
